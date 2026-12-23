@@ -18,5 +18,5 @@
 - I inspected the request header and see various things
 - I changed value of Content Length to 100, and the website did not load, which made me suspicious
 - I changed it again to 0 and yes! we got the flag
-- ![[Pasted image 20250706004101.png]]
+- ![Pasted image 20250706004101](Pasted%20image%2020250706004101.png)
 	- flag - picoCTF{#0TP_Bypvss_SuCc3$S_e1eb16ed}

@@ -16,5 +16,5 @@ Hint: Sometimes the best flags come to those who... scroll with patience. 😉 N
 
 #### 2. Step-by-Step Solution:
 - When I was scrolling the `rules` section of the website I got the pop up
-- ![[Pasted image 20250708125938.png]]
+- ![Pasted image 20250708125938](Pasted%20image%2020250708125938.png)
 - flag - HnH{!_4gr33_t0_th3_rul3s!}

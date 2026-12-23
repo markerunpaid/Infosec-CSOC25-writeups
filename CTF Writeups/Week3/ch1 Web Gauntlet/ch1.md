@@ -52,7 +52,7 @@
 	- username - adm'||'in';
 	- password - anything
 	- Yes! worked again!
-	- ![[Pasted image 20250705161718.png]]
-- ![[Pasted image 20250705161749.png]]
+	- ![Pasted image 20250705161718](Pasted%20image%2020250705161718.png)
+- ![Pasted image 20250705161749](Pasted%20image%2020250705161749.png)
 - Here is our flag
 - Flag - picoCTF{y0u_m4d3_1t_cab35b843fdd6bd889f76566c6279114}

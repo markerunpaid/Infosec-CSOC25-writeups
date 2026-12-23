@@ -18,7 +18,7 @@
 - First the website shows -
 	- *Only people who use the official PicoBrowser are allowed on this site!*
 	- This suggests we have to do something with browser name, I got to know that we change user agent which is diff for all browsers to mimic another browser while using other
-	- ![[Pasted image 20250706000940.png]]
+	- ![Pasted image 20250706000940](Pasted%20image%2020250706000940.png)
 	- Here I change it to `PicoBrowser`
 - `I don't trust users visiting from another site.`
 	- Now I change need to change the referer header which tells the page what previous page has directed user to this
@@ -42,5 +42,5 @@
 	- I change it to sweden and swedish
 	- header --> Accept-Language : sv-SE
 - Yes we finally got the flag, below is the final page that shows all the added headers
-- ![[Pasted image 20250706002604.png]]
+- ![Pasted image 20250706002604](Pasted%20image%2020250706002604.png)
 - flag - picoCTF{http_h34d3rs_v3ry_c0Ol_much_w0w_b22d773c}

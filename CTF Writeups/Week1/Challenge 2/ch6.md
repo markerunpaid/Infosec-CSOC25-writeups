@@ -23,10 +23,10 @@ https://artifacts.picoctf.net/picoMini+by+redpwn/Forensics/advanced-potion-makin
 ```
 - On seeing this 'gamma' 'sRG' etc we guess it might be an image, so I checked headers for famous image formats like png, jpeg, jpg
 - I also compare this with a normal png file to figure out the wrong bytes
-- ![[Pasted image 20250704150442.png]]
+- ![Pasted image 20250704150442](Pasted%20image%2020250704150442.png)
 - Upon searching I found the first 8 bytes also called magic numbers must be same for all the pngs.
 - On studying I found about iHDR header in our image they are wrong too so i fix them
 - Yes now we can open the png after correcting the headers but it's a big all red image so I think I have to do something with layers
-- ![[Pasted image 20250704152333.png]]
+- ![Pasted image 20250704152333](Pasted%20image%2020250704152333.png)
 - I changed the background color and here we got out flag.
 - Flag - picoCTF{w1z4rdry}

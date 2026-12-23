@@ -26,7 +26,7 @@ Hint: Analyze the script for encoding/encryption methods. The G|-|O.S.T tried to
 - The metadata is base64 encrypted, when we decode it, it tells the steps of encryption of the flag
 - I apply the decryption steps in reverse of the order of encryption to the userdata, which gets us json which has the flag
 - I use a python script for all types of base and hex encodings
-- ![[Pasted image 20250708170428.png]]
+- ![Pasted image 20250708170428](Pasted%20image%2020250708170428.png)
 - now I decrypt the userdata with the steps I got
 - decrypted
 	`{"level": "easy", "start_time": 1751974203, "time_limit": 60, "password": "amilap", "encoded_password": "MzYzMTM2NDQzNjM5MzY0MzM2MzEzNzMw", "is_reversible": true, "salt": null, "iterations": null}`

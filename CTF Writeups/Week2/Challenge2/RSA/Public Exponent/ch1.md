@@ -12,7 +12,7 @@
 
 #### 1. Understanding the Challenge:
 - We are given two files with the following content
-- ![[Pasted image 20250703020745.png]]
+- ![Pasted image 20250703020745](Pasted%20image%2020250703020745.png)
 - On analyzing salty.py we get since the exponent `e` is  `1` no matter what `N` be the private key `d` will always be `1`
 - This is because modular inverse of `1` w.r.t to any number >1 is always one
 - Now since `d==1` , the encryption would fail, this is because

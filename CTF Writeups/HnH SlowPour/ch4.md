@@ -20,7 +20,7 @@ Every great platform has an origin story, and experienced CTF participants know 
 #### 3. Step-by-Step Solution:
 - I inspected the website's source of every page and searched for the flag using ctrl+F
 - I found it here
-- ![[Pasted image 20250708132007.png]]
+- ![Pasted image 20250708132007](Pasted%20image%2020250708132007.png)
 - flag - HnH{So0o0_t!ny}
 - Cool thing is its hidden right after the flag 🚩 emoji on the page!
 

@@ -213,5 +213,5 @@ b9    db    f7    7c    87    e4    b0    df    87    c4    9d    82    d7    ce
 -  Note we have multiple options for some places however I was lucky enough that the first key in fact worked
 - I rotated each column with corresponding key value, then converted the array into bytes and finally wrote the binary data into a file and named it as .png
 - The image had a qr which I scanned to get the flag
-- ![[Pasted image 20250706162900.png]]
+- ![Pasted image 20250706162900](Pasted%20image%2020250706162900.png)
 - flag - picoCTF{ce96332407ef1381c0bcc59e4154afc8}

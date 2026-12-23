@@ -38,5 +38,5 @@ darshit_2802@LAPTOP-LN6N198R:~/hideme/_flag.png.extracted/secret$ ls
 flag.png
 darshit_2802@LAPTOP-LN6N198R:~/hideme/_flag.png.extracted/secret$ gimp flag.png
 ```
-![[Pasted image 20250703204540.png]]
+![Pasted image 20250703204540](Pasted%20image%2020250703204540.png)
 - The flag - picoCTF{Hiddinng_An_imag3_within_an_ima9e_96539bea}

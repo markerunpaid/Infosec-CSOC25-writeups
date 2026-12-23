@@ -295,5 +295,5 @@ for key in keys:
 
         continue
 ```
-- ![[Pasted image 20250706175542.png]]
+- ![Pasted image 20250706175542](Pasted%20image%2020250706175542.png)
 - flag - picoCTF{14fb9aed341eac600d5322c198b64c87}

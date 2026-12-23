@@ -67,5 +67,5 @@ username='admin' AND 1(true)
 true AND true = true
 ```
 - We bypassed the login!!!
-- ![[Screenshot 2025-07-05 180605.png]]
+- ![Screenshot 2025-07-05 180605](Screenshot%202025-07-05%20180605.png)
 - Flag = picoCTF{yOu_m4d3_1t_cab35b843fdd6bd889f76566c6279114}

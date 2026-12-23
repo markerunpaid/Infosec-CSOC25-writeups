@@ -18,9 +18,9 @@
 - I compared the original files hexdata to a sample bmp.
 - I found the DIB header was different and also the `bfOffBits` - Offset (in bytes) from start of file to pixel data
 - The offset for most bmp files is 36 00 00 00 which was different here, so I made the two changes
-- ![[Screenshot 2025-07-04 182347.png]]![[Screenshot 2025-07-04 182521.png]]
+- ![Screenshot 2025-07-04 182347](Screenshot%202025-07-04%20182347.png)![Screenshot 2025-07-04 182521](Screenshot%202025-07-04%20182521.png)
 - You can see the changes I made
-- Now we can open the image![[Screenshot 2025-07-04 182541.png]]
+- Now we can open the image![Screenshot 2025-07-04 182541](Screenshot%202025-07-04%20182541.png)
 - This is some sort of joke you can see the `nota flag`
 - Now for the following part I was totally stuck, I tried zsteg, read the image data, did alot of stuff but was not able to interpret so I read some hints and got to know the image has been cropped
 - The size of the image is 2.9 MB  (we can get this data easily from exiftool)
@@ -35,7 +35,7 @@
 		- uses `Little Endian` in which bytes are stored in reverse order
 		- Little endian = 3E 03 00 00
 		- So we change the hex bit height which is at 22 offset
-		- ![[Screenshot 2025-07-04 182759.png]]
+		- ![Screenshot 2025-07-04 182759](Screenshot%202025-07-04%20182759.png)
 - After this we finally get our flag
-	- ![[Screenshot 2025-07-04 182748.png]]
+	- ![Screenshot 2025-07-04 182748](Screenshot%202025-07-04%20182748.png)
 - Flag - picoCTF{qu1t3_a_v13w_2020}
